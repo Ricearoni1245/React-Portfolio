@@ -23,7 +23,7 @@ This site demonstrates my personality, skills, and presents the tone I provide t
 
 ```bash
 src/
-|-assets/ # Images
+|-assets/ # Images  
 |-components/ #Reusable UI components 
 |-hooks/ #Custom  React Hooks
 |-styles/ #Tailwind + custom theme CSS
