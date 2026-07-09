@@ -80,6 +80,9 @@ npm run dev
 
 Create `contact-api/.env` from `contact-api/.env.example` and set your real Turnstile + SMTP credentials.
 
+### Secrets
+Real `.env` files are intentionally ignored and should not be committed. The checked-in `.env.example` files contain placeholders only; production values such as the Turnstile secret key and SMTP password must come from the server environment or deployment secret manager.
+
 ### VPS service files
 - systemd unit template: `ops/jody-contact-api.service`
 - Nginx reverse proxy snippet: `ops/nginx-contact-api.conf`

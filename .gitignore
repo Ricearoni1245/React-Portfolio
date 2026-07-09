@@ -18,6 +18,39 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment files (keep examples)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!.env.*.example
+!**/.env.example
+!**/.env.*.example
+.envrc
+.envrc.*
+
+# Secrets and credential material
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ppk
+*credentials*.json
+*service-account*.json
+firebase-adminsdk-*.json
+cookies.txt
+**/cookies.txt
+secrets/
+.secrets/
+**/secrets/
+**/.secrets/
+.tmp/
 
 
 # Archives and local release bundles
